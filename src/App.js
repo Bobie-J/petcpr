@@ -16,6 +16,7 @@ import DiagUserScreen from './pages/DiagUserScreen';
 import BenefitsListScreen from './pages/BenefitsListScreen';
 import ForgotPasswordScreen from './pages/ForgotPasswordScreen';
 import SetPasswordScreen from './pages/SetPasswordScreen';
+import GuideScreen from './pages/GuideScreen';
 
 // 🛡️ reCAPTCHA Provider のインポート
 import { GoogleReCaptchaProvider } from 'react-google-recaptcha-v3';
@@ -435,7 +436,8 @@ function AppContent() {
             faqList={faqList}
           />
         } />
-        
+
+        <Route path="/guide" element={<GuideScreen />} />        
         <Route path="/forgot-password" element={<ForgotPasswordScreen />} />
         <Route path="/set-password" element={<SetPasswordScreen />} />
       </Routes>
